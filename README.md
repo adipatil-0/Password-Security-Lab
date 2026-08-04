@@ -8,6 +8,14 @@ An educational cybersecurity tool built with Python and Streamlit that teaches h
 
 ---
 
+## 🌐 Live Demo
+
+**[https://password-security-lab-1.onrender.com](https://password-security-lab-1.onrender.com)**
+
+> Hosted on Render's free tier — the instance spins down after 15 minutes of inactivity, so the first request after idling may take 30–50 seconds to wake up.
+
+---
+
 ## 📸 Screenshots
 
 *(Add screenshots here after running the app locally — e.g. `assets/screenshot_home.png`, `assets/screenshot_benchmark.png`)*
